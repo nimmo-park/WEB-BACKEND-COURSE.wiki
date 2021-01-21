@@ -25,3 +25,10 @@ mysql 실행 명령어 :  mysql.server start -> Starting MySQL. SUCCESS! 옆에 
 명령어 : brew services restart mysql
 ### 데몬으로 실행되고 있는 목록이 궁금한 경우 확인하는 명령어
 명령어 : brew services list
+### Mac에서 MySQL 종료 명령어
+시작 명령어 : mysql.server start
+종료 명령어 : mysql.server stop
+
+### Mac에서 homebrew으로 실행한 경우
+실행 명령어 : brew services start mysql
+종료 명령어 : brew services stop mysql
