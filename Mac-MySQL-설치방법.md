@@ -30,5 +30,5 @@ mysql 실행 명령어 :  mysql.server start -> Starting MySQL. SUCCESS! 옆에 
 종료 명령어 : mysql.server stop
 
 ### Mac에서 homebrew으로 실행한 경우
-실행 명령어 : brew services start mysql
+실행 명령어 : brew services start mysql<br/>
 종료 명령어 : brew services stop mysql
