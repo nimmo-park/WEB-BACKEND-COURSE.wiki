@@ -35,6 +35,6 @@ DB
 * 행(Row) : Column들의 값의 조합. 레코드라고 불림. 기본키(PK)에 의해 구분. 기본키는 중복을 허용하지 않으며 없어서는 안 됩니다.
 * Field : Row와 Column의 교차점으로 Field는 데이터를 포함할 수 있고 없을 때는 NULL 값을 가지고 있습니다.
 
-### 테이블 구조확인
+### [ 테이블 구조확인 명령어]
 * desc table name
 * describe table name
